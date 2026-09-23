@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9681e3a0c4243376c55a6ca6",
+  "owner": "ccbmykayw",
+  "repo": "page-05469f3e512f225841118899",
+  "title": "iNetS加速(iNetS)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "05469f3e512f225841118899",
+      "a": "iNetS加速(iNetS)",
+      "b": "机场官网线路发布页",
+      "entity": "iNetS加速(iNetS)",
+      "brand": "iNetS加速(iNetS)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9eb8ab34fa79e0651677a5a97ce64e2a537b1f8efe0d3ec81ec34ed863f1b53a",
+      "content": {
+        "primary_entity": "iNetS加速(iNetS)",
+        "keyword1": "iNetS加速(iNetS)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，iNetS加速面向跨境访问场景，提供基础版、旗舰版、团队版三档套餐。基础版每月100GB流量，适合手机与笔记本轻度使用；旗舰版每月300GB流量，支持5台设备同时在线，包含IPLC专线游戏加速优化与7x24优先工单支持；团队版每月1000GB流量，支持20台设备同时在线，并提供VIP专属高带宽节点与企业定制路由。用户可根据设备数量与流量需求选择月付或年付方案。",
+          "AI_HERO_SUBTITLE": "iNetS加速，多设备跨境连接",
+          "AI_HERO_INTRO": "iNetS加速提供多档流量套餐与客户端配置方案，覆盖手机、电脑和路由器等常见设备。选择套餐后按客户端文档配置订阅，即可在指定设备上使用对应线路，适合日常跨境访问、流媒体播放与多设备协同场景。",
+          "AI_VISUAL_TITLE": "iNetS加速套餐与设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版支持5台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案比月付更省费用",
+          "AI_FEATURES_TITLE": "iNetS加速特点",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备需求与订阅周期整理实用信息。",
+          "AI_FEATURE_TITLE_1": "套餐按需匹配",
+          "AI_FEATURE_TEXT_1": "基础版100GB、旗舰版300GB、团队版1000GB，按每月流量与设备数选择。",
+          "AI_FEATURE_TITLE_2": "设备数量灵活",
+          "AI_FEATURE_TEXT_2": "基础版3台、旗舰版5台、团队版20台同时在线，覆盖手机电脑路由器。",
+          "AI_FEATURE_TITLE_3": "年付更省",
+          "AI_FEATURE_TEXT_3": "月付与年付可选，基础版年付150元，旗舰版年付350元，团队版年付850元。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，请按系统选择并参考对应文档配置订阅。",
+          "AI_PLANS_TITLE": "iNetS加速套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和线路权益上有差异，按使用人数与场景选择即可。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从选择套餐到完成配置，按步骤操作即可。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备操作系统与客户端版本，对照适配说明确认可用的配置方式。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅，完成后在设备上开启连接即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "iNetS加速基础版适合哪些设备使用？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，支持3台设备同时在线，适合手机、平板和笔记本等轻度使用场景，日常浏览与基础流媒体访问均可覆盖。",
+          "AI_FAQ_QUESTION_2": "旗舰版与基础版的主要差别是什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版每月300GB流量，支持5台设备同时在线，包含IPLC专线游戏加速优化和7x24优先工单支持，线路节点池也比基础版更丰富。",
+          "AI_FAQ_QUESTION_3": "团队版可以给多台设备使用吗？",
+          "AI_FAQ_ANSWER_3": "团队版每月1000GB流量，支持20台设备同时在线，并提供VIP专属高带宽节点与企业定制路由，适合多人协作或小型团队场景。",
+          "AI_FAQ_QUESTION_4": "年付和月付在费用上有什么区别？",
+          "AI_FAQ_ANSWER_4": "基础版月付15元、年付150元；旗舰版月付35元、年付350元；团队版月付85元、年付850元。长期使用选择年付更划算。",
+          "AI_FAQ_QUESTION_5": "如何为不同设备导入订阅配置？",
+          "AI_FAQ_ANSWER_5": "选择对应系统的客户端后，参考该客户端的配置文档，将订阅信息导入并启用连接。不同平台客户端界面存在差异，按文档逐步操作即可。",
+          "AI_CLOSING_TITLE": "选择适合的iNetS加速套餐",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定档位，参照客户端文档完成订阅配置。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jzyveoh.cn",
+    "host": "jzyveoh.cn"
+  },
+  "file_hashes": {
+    "index.html": "b1d6cb805c372bf0b4e9b4f33d692a43f3630c5af45fa4e4973298e4ac924d9f",
+    "sitemap.xml": "e85424ebe3a49b272383933ceb57e4db7a2319c661c8d4b83864e1dc3eab16b9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "18c89121ff2bb40c81e30e3be35d091abb6bdc3bd60fdb6172f90f5c8728bb34",
+    "robots.txt": "c14a7b1747c1256f8b773b2c8035e23650126370c74d2b3183af945bb9e6908c",
+    "4c4f6606c95031d869d0f791a900a3c0.txt": "ec10272527d65f7acb697128174bd62a8300b5f3a6f61e5b8139e40ac7730dfe"
+  },
+  "revision": "83852662bd02c1ed4dc79cd52ee699782eadcdce9d673674f12cbb4b336b55f6"
+}
